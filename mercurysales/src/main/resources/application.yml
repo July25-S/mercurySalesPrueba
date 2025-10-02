@@ -1,0 +1,15 @@
+spring:
+  server:
+    port: 8091
+  datasource:
+    url: jdbc:sqlserver://localhost:1433;databaseName=mercurySales;encrypt=true;trustServerCertificate=true;
+    username: juliana
+    password: 1020JUly*
+    driver-class-name: com.microsoft.sqlserver.jdbc.SQLServerDriver
+  jpa:
+    hibernate:
+      ddl-auto: create
+    properties:
+      hibernate:
+
+        dialect: org.hibernate.dialect.SQLServerDialect
